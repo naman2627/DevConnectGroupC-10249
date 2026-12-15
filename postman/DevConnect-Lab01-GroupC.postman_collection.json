@@ -579,7 +579,7 @@
             "description": "ownerId and member developerIds are resolved through the repositories before the relationships are assigned.",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"projectTitle\": \"DevConnect API\",\n  \"projectDescription\": \"Lab 01 Spring Boot REST API for developers and projects.\",\n  \"ownerId\": 1,\n  \"skills\": [\n    \"rest\",\n    \"jpa\"\n  ],\n  \"techStack\": [\n    \"Java\",\n    \"Spring Boot\",\n    \"PostgreSQL\"\n  ],\n  \"gitHubUrl\": \"https://github.com/naman2627/DevConnectGroupC\",\n  \"members\": [\n    {\n      \"developerId\": 2,\n      \"role\": \"MENTOR\"\n    }\n  ]\n}",
+              "raw": "{\n  \"projectTitle\": \"DevConnect API\",\n  \"projectDescription\": \"Lab 01 Spring Boot REST API for developers and projects.\",\n  \"ownerId\": 1,\n  \"skills\": [\n    \"rest\",\n    \"jpa\"\n  ],\n  \"techStack\": [\n    \"Java\",\n    \"Spring Boot\",\n    \"PostgreSQL\"\n  ],\n  \"gitHubUrl\": \"https://github.com/naman2627/DevConnectGroupC-10249\",\n  \"members\": [\n    {\n      \"developerId\": 2,\n      \"role\": \"MENTOR\"\n    }\n  ]\n}",
               "options": {
                 "raw": {
                   "language": "json"
